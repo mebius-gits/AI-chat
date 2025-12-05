@@ -1,0 +1,128 @@
+/* ===== Weather Card Styles (Modern Minimalist Horizontal Override) ===== */
+.weather-card {
+    background: #ffffff;
+    color: #333;
+    border-radius: 16px;
+    padding: 20px;
+    margin-top: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    overflow: hidden;
+    position: relative;
+    animation: fadeIn 0.5s ease-out;
+    border: 1px solid #eaeaea;
+}
+
+.weather-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.weather-location {
+    font-size: 1.2em;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #1a1a1a;
+}
+
+/* Horizontal Scroll Container */
+.weather-forecast-list {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    overflow-x: auto;
+    padding-bottom: 8px;
+    scrollbar-width: none;
+    /* Firefox */
+}
+
+.weather-forecast-list::-webkit-scrollbar {
+    display: none;
+    /* Chrome/Safari */
+}
+
+/* Minimalist Card Item */
+.weather-forecast-item {
+    min-width: 130px;
+    background: #f8f9fa;
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s ease;
+    border: 1px solid #eee;
+    text-align: center;
+}
+
+.weather-forecast-item:hover {
+    transform: translateY(-3px);
+    background: #ffffff;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.06);
+    border-color: #e0e0e0;
+}
+
+.weather-time-range {
+    font-size: 0.75em;
+    color: #666;
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+.weather-main-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    width: 100%;
+}
+
+.weather-condition-badge {
+    background: transparent;
+    padding: 0;
+    color: #333;
+    font-size: 0.9em;
+    font-weight: 600;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.weather-condition-badge span {
+    font-size: 2em;
+    /* Larger icon */
+    margin-bottom: 4px;
+}
+
+.weather-temp-range {
+    font-size: 1em;
+    font-weight: 700;
+    color: #1a1a1a;
+}
+
+.weather-details-row {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 0.75em;
+    color: #888;
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid #eee;
+    width: 100%;
+    align-items: center;
+}
+
+.weather-detail-item {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}

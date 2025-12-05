@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+azure-ai-inference
+azure-core
+python-dotenv
+httpx

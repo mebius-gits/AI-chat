@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 助手 - 對話平台</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <!-- 側邊欄 -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <button class="new-chat-btn" id="newChatBtn">
+                    <span class="icon">+</span>
+                    新建對話
+                </button>
+            </div>
+
+            <div class="chat-history">
+                <h3>對話歷史</h3>
+                <div class="history-list" id="historyList">
+                    <!-- 動態生成 -->
+                </div>
+            </div>
+
+            <div class="sidebar-footer">
+                <button class="sidebar-btn" id="settingsBtn" title="設定">
+                    <span class="icon">⚙️</span>
+                    設定
+                </button>
+                <button class="sidebar-btn" id="clearBtn" title="清除所有">
+                    <span class="icon">🗑️</span>
+                    清除
+                </button>
+            </div>
+        </aside>
+
+        <!-- 主聊天區域 -->
+        <main class="chat-container">
+            <div class="chat-header">
+                <div class="header-content">
+                    <h1>AI 助手</h1>
+                    <p class="header-subtitle">智能對話助手</p>
+                </div>
+                <button class="menu-btn" id="menuBtn" title="選單">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+            <div class="messages-container" id="messagesContainer">
+                <div class="welcome-message">
+                    <div class="welcome-icon">👋</div>
+                    <h2>歡迎使用 AI 助手</h2>
+                    <p>開始一段智能對話吧</p>
+                    <div class="quick-prompts">
+                        <button class="prompt-btn" onclick="setPrompt('解釋人工智能是什麼')">
+                            解釋人工智能
+                        </button>
+                        <button class="prompt-btn" onclick="setPrompt('寫一個簡短的故事')">
+                            寫個故事
+                        </button>
+                        <button class="prompt-btn" onclick="setPrompt('給我幾個有趣的事實')">
+                            有趣的事實
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <div class="input-wrapper">
+                    <textarea id="messageInput" class="message-input" placeholder="輸入你的問題..." rows="1"></textarea>
+                    <button class="send-btn" id="sendBtn" title="發送">
+                        <span class="send-icon">➤</span>
+                    </button>
+                </div>
+                <p class="input-hint">提示：按 Shift + Enter 換行，Enter 發送</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- 訊息編輯菜單 -->
+    <div class="context-menu" id="contextMenu">
+        <button class="menu-item" id="editBtn">
+            <span class="icon">✏️</span>
+            編輯
+        </button>
+        <button class="menu-item" id="copyBtn">
+            <span class="icon">📋</span>
+            複製
+        </button>
+        <button class="menu-item" id="deleteBtn">
+            <span class="icon">🗑️</span>
+            刪除
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
